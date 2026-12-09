@@ -138,7 +138,7 @@ export function WebsiteHome() {
               </div>
             </article>
             <article className="hero-visual">
-              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80" alt="Warehouse staff scanning boxes for outbound shipments" />
+              <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&h=900&q=80" alt="Warehouse aisle with shelves of boxes ready to ship" />
               <div className="hero-stats">
                 <div><strong>130</strong><span>{copy.teamMembers}</span></div>
                 <div><strong>2</strong><span>{copy.warehouseSites}</span></div>
