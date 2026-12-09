@@ -148,6 +148,7 @@ These instructions apply to coding agents working anywhere in this repository.
 ## While implementing
 
 - Follow `.agents/rules/monorepo-conventions.md` and any more specific instructions that apply to the touched area.
+- For implementation and refactoring work, follow `.agents/skills/clean-code-craftsman/SKILL.md`: spec first, failing tests before code, a separate clean-up pass over the diff, and the project's checks as the definition of done.
 - Keep changes within the canonical monorepo folders and use the stack already present there.
 - Prefer focused, reversible changes. Do not invent business facts, API contracts, credentials, or operational policies.
 - After each substantive edit, run the narrowest available test, typecheck, build, or runtime check before widening the change.
